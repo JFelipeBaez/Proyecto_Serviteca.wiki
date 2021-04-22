@@ -1,0 +1,2 @@
+## Partes del Proyecto
+* [Requerimientos] 
