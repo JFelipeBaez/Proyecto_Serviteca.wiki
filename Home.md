@@ -3,8 +3,11 @@
 Características: 
 
 │ Requerimientos │ Versión │ 
-│------│------│
-│ JDK │ 1.8 o Superior │
-│ Base de Datos │ SQLite │
-│ Spring │ 2.4 │
+│------│-----│
+│ JDK │1.8 o Superior │
+│ Base de Datos │SQLite │
+│ Mavon │2.0│
+│ Spring │2.4 │
+
+***
 
