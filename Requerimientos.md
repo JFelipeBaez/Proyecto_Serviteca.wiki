@@ -2,4 +2,5 @@ Página de los Requerimientos
 
 | Código | Descripción | Usuario | Desarrollador |
 | -------|-------------|---------|---------------|
-| RQ01 | Deseo que la aplicación | Usuario | Johan Felipe Báez |
+| RQ01 | La aplicación debe permitir al usuario registrarse cómo cliente, y a la vez le solicita los datos básicos de contacto como nombre, apellido, correo electrónico, teléfono, a la par que verifica el registro de datos obligatorios y le permita editar y eliminar datos ingresados. Simultáneamente el sistema debe almacenar los datos del cliente y generar mensaje de cliente registrado. En caso de error el sistema le facilitará reiniciar el proceso y mostrará mensaje faltan datos obligatorios, entonces el sistema indicará los datos obligatorios que no se diligenciaron. | Dora Pulido | Johan Felipe Báez |
+|RQ02| La aplicación debe desplegar un menú donde se visualice las actividades que puede ejecutar el cliente, e informar sobre los servicios que presta la serviteca (servicio técnico automotriz), además debe tener la opción de solicitar cita. Por ejemplo, deben aparecer los datos de ubicación de la serviteca como dirección, teléfono, horario de atención y equipo humano que atiende. | Dora Pulido | Johan Felipe Báez| 
