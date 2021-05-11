@@ -21,3 +21,4 @@ El cliente está registrado y se le agenda una nueva sesión dando fecha y hora.
 |RQ0| Cada servicio de la serviteca tendrá un costo específico para qué al finalizar  la atención genere un costo total de todos los servicios solicitados.. | Dora Pulido | Johan Felipe Báez| 
 |
 |RQ0| En cada agendamiento generado por la aplicación se debe visualizar el nombre, teléfono y dirección del cliente, también la fecha y lugar de la visita, y una la lista de los servicios seleccionados por el cliente. | Dora Pulido | Johan Felipe Báez| 
+|
