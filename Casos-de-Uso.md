@@ -4,7 +4,7 @@ Casos de Uso
 
 | Código | Nombre Corte | Prioridad |
 | ------| ------|------|
-| CU01 [[CU01]] : CU01 | Registro de Usuarios | Alta | 
+| [[CU01]] | Registro de Usuarios | Alta | 
 | CU02 | Almacenamiento de Datos | Alta |
 | CU03 | Menú interactivo | Medio |
 | CU04 | Calendario de Registro de citas | Alta |
