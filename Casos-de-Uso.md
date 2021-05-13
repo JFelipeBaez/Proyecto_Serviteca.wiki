@@ -8,8 +8,6 @@ Casos de Uso
 | [[CU02]] | Almacenamiento de Datos | Alta |
 | [[CU03]] | Menú interactivo | Medio |
 | [[CU04]] | Calendario de Registro de citas | Alta |
-| [[CU05]] | Agenda Semanal | Media |
-| [[CU06]] | Modificar la hora de reserva | Alta |
-| [[CU07]] | Gestión de Visitas de Clientes | Alta |
-| [[CU08]] | Generar un costo Final en factura | Alta |
-| [[CU09]] | Visualización de datos personales en agendamiento | Alta |
+| [[CU05]] | Gestión de Visitas de Clientes | Media |
+| [[CU06]] | Generar un costo Final en factura | Alta |
+| [[CU07]] | Visualización de datos personales en agendamiento | Alta |
