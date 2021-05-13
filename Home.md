@@ -1,13 +1,25 @@
 # Proyecto Software de Apoyo a Serviteca
 
-Características: 
 
+## Descripción
+Con este Proyecto se espera ayudar a los centros automotriz (Servitecas) a gestionar las visitar de sus clientes y los servicios que presta el centro. 
+
+
+## Características: 
 | Requerimientos |Versión|
 |------|------|
 |JDK |1.8 o Superior|
 |Base de Datos |SQLite|
-|Mavon |2.0|
-|Spring |2.4|
 
-***
 
+## Créditos 
+* Desarrollador: Johan Felipe Báez Maldonado
+* Cliente: Dora Cecilia Pulido
+* Editor/Director: Giovanny Alexander Briceño
+
+### Proyecto:
+Ingeniería de Software 1 - Universidad Central
+
+8° Semestre Ingeniería de Sistemas
+
+2021-1
